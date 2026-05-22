@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #111827;
+  padding: 30px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 48px;
+}
+
+nav {
+  background-color: #1e293b;
+  padding: 15px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+main {
+  min-height: 70vh;
+  padding: 40px;
+}
+
+footer {
+  background-color: #111827;
+  padding: 30px;
+  text-align: center;
+}
+
+footer h2 {
+  margin-bottom: 10px;
+}
+
+footer p {
+  margin-bottom: 20px;
+}
+
+button {
+  background-color: #38bdf8;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #0ea5e9;
+}
+
+.productos-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.producto-card {
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+}
+
+.cart-widget {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 20px;
+}

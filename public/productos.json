@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nombre": "Monitor LG 24",
+    "precio": 180000
+  },
+  {
+    "id": 2,
+    "nombre": "RTX 3060",
+    "precio": 450000
+  },
+  {
+    "id": 3,
+    "nombre": "Ryzen 5 5600G",
+    "precio": 220000
+  }
+]
