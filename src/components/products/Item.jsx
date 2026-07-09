@@ -1,17 +1,29 @@
-import { useContext } from "react"
-import { CartContext } from "../../context/CartContext"
+import { useContext } from "react";
+import { CartContext } from "../../context/CartContext";
 
-function Item({ nombre, precio }) {
+function Item({ id, nombre, precio, imagen }) {
 
-  const { addToCart } = useContext(CartContext)
+  const { addToCart } = useContext(CartContext);
 
   const producto = {
+    id,
     nombre,
-    precio
-  }
+    precio,
+    imagen,
+  };
 
   return (
     <div className="producto-card">
+
+      <img
+        src={imagen}
+        alt={nombre}
+        style={{
+          width: "200px",
+          height: "200px",
+          objectFit: "contain",
+        }}
+      />
 
       <h3>{nombre}</h3>
 
@@ -22,7 +34,7 @@ function Item({ nombre, precio }) {
       </button>
 
     </div>
-  )
+  );
 }
 
-export default Item
+export default Item;
